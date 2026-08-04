@@ -1,0 +1,20 @@
+# Hexadecimal Renk Kodu
+
+Hexadecimal (Hex) renk kodları, CSS'te renk vermek için kullanılan yöntemlerden biridir. Renkler `#` işareti ile başlar ve **0-9 ile **A-F** karakterlerinden oluşur.
+Örnek:
+h1{
+    color: #ff0000;
+}
+Bu kod `h1` etiketinin yazı rengini kırmızı yapar.
+Bazı örnek Hex renk kodları:
+color: #ff0000;   /* Kırmızı */
+color: #0000ff;   /* Mavi */
+color: #00ff00;   /* Yeşil */
+color: #000000;   /* Siyah */
+color: #ffffff;   /* Beyaz */
+
+Hexadecimal renk kodları web sitelerinde en çok kullanılan renk gösterme yöntemlerinden biridir.
+
+internete hexadecimal css yazarak renk ayarını kendi sitenize göre yapabilirsiniz
+
+Hexadecimal sistemi binary (ikili) sistemden gelir 

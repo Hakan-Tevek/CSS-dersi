@@ -1,0 +1,26 @@
+her tarayıcının kendine ait fontu var 
+fontu değiştirelim 
+font-family:arial,Helvetica,sans-serif; yazı tipi değişir 
+taryıcı ilk olarak arial kullanmayı dener olmaz ise digeri oda olmuyor ise herhangi sans-serif fontunu 
+gösterir
+
+monospace tipi ise tüm harflerin aynnı genişlikde olduğu font ailesi
+
+font-size: large; yazının boyutunu hazır bir büyük boyuta ayarlar veya px verebilirsiniz ör 10px  yazı boyutunu
+büyütür kendin ayarla
+
+font-height; :
+font boyutunun aralarında ne kadar boşluk olcağı 2.6 veya 1.6 yazabilirsin kafana göre
+
+letter-spacing: ; harfler arasında ne kadar boşluk olcağı px seklinde belirte bilirsin
+
+font-weight: ; yazının kalınlını verirsin
+bold gibi bolder lighter gibi veya normal yada rakamla ör 100 gibi 
+
+
+ text-decoration: ; yazının dekorasyonun ayarlarsın 
+underline yazının altını çizer line-through yazının ortasına çizgi eklemek için 
+oberline üstünü çizer  
+text-decoration-color: red ; çizginin rengi kırmızı
+
+

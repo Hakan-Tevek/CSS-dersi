@@ -1,0 +1,7 @@
+Alpha Nedir
+
+Alpha, rengin saydamlık (şeffaflık) değerini ayarlamak için kullanılır.
+Kullanımı
+color: rgba(255, 0, 0, 0.5);
+
+Buradaki `0.5` Alpha değeridir. Değer 0 olursa tamamen şeffaf 1 olursa tamamen görünür olur.

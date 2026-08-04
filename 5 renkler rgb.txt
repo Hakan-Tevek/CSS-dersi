@@ -1,0 +1,6 @@
+kırmızı yesil mavi vardır rgb de
+
+mesela
+background: rgba 0,0,0;
+arka plan siyah olur bu sekil farklı rakamlar girerek farklı renklerin çıktığını görürsünüz
+veya internete css rgb kodları yazarak bulabilirsiniz
