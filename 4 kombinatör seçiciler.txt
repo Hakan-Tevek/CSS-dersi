@@ -1,0 +1,57 @@
+# CSS Kombinatör Seçicileri
+
+Kombinatör seçiciler, HTML etiketleri arasındaki ilişkiye göre seçim yapmak için kullanılır.
+
+## Alt Eleman Seçici (Boşluk)
+
+Bir etiketin içindeki bütün alt etiketleri seçmek için kullanılır.
+
+```css
+div p{
+    color: red;
+}
+```
+
+Bu kod `div` etiketinin içindeki bütün `p` etiketlerini seçer.
+
+---
+
+## Çocuk Eleman Seçici (>)
+
+Sadece doğrudan çocuk olan etiketleri seçmek için kullanılır.
+
+```css
+div > p{
+    color: blue;
+}
+```
+
+Bu kod sadece `div` etiketinin doğrudan içindeki `p` etiketlerini seçer.
+
+---
+
+## Bitişik Kardeş Seçici (+)
+
+Bir etiketten hemen sonra gelen ilk etiketi seçmek için kullanılır.
+
+```css
+h1 + p{
+    color: green;
+}
+```
+
+Bu kod `h1` etiketinden hemen sonra gelen ilk `p` etiketini seçer.
+
+---
+
+## Genel Kardeş Seçici (~)
+
+Bir etiketten sonra gelen bütün kardeş etiketleri seçmek için kullanılır.
+
+```css
+h1 ~ p{
+    color: purple;
+}
+```
+
+Bu kod `h1` etiketinden sonra gelen bütün `p` etiketlerini seçer.

@@ -1,0 +1,14 @@
+ilk olarak bir css dosyası olusturun ve head içine
+<link rel="stylesheet" href="css dosyası yolu"> bu komutu yazıp bu sekil kullanılabilir 
+
+2 olarak
+
+head içine 
+<style>
+
+</style>
+bunu yazını bunun arasına css kodları yazılır 
+
+son olarak ör h1 tagınız var 
+<h1 style="color: red;">style</h1>
+içine style yazarak içine css kodunuzu ekleye bilirsiniz ben yazı rengi kırmızı olsun dedim

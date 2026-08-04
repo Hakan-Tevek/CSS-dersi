@@ -1,0 +1,81 @@
+# CSS Temel Seçiciler
+
+CSS'te hangi HTML etiketine özellik vereceğimizi seçmek için seçiciler (Selectors) kullanılır. İlk olarak hangi etikete CSS vereceksek onu seçeriz. Daha sonra süslü parantez `{ }` içerisine vereceğimiz CSS kodlarını yazarız.
+
+## Etiket Seçici
+
+Etiket seçici en çok kullanılan seçicidir. HTML etiketinin adını yazarak kullanırız.
+
+```css
+h1{
+    color: red;
+}
+```
+
+Bu kod sayfadaki bütün `h1` etiketlerinin yazı rengini kırmızı yapar. Aynı şekilde `p`, `button`, `img`, `div` gibi diğer HTML etiketlerini de seçebiliriz.
+
+## Class Seçici
+
+Class seçici aynı CSS kodunu birden fazla etikete vermek için kullanılır. Class kullanırken başına `.` (nokta) koyarız.
+
+HTML
+
+```html
+<h1 class="baslik">Merhaba</h1>
+<p class="baslik">Yazı</p>
+```
+
+CSS
+
+```css
+.baslik{
+    color: blue;
+}
+```
+
+Bu kod `class="baslik"` olan bütün etiketlerin yazı rengini mavi yapar. Class istediğimiz kadar kullanılabilir.
+
+## ID Seçici
+
+ID seçici sadece tek bir etikete özellik vermek için kullanılır. ID kullanırken başına `#` koyarız.
+
+HTML
+
+```html
+<h1 id="logo">Merhaba</h1>
+```
+
+CSS
+
+```css
+#logo{
+    color: green;
+}
+```
+
+Bu kod sadece `id="logo"` olan etiketi etkiler. Aynı sayfada aynı ID birden fazla kullanılmamalıdır.
+
+## Evrensel Seçici
+
+Evrensel seçici sayfadaki bütün HTML etiketlerini seçmek için kullanılır.
+
+```css
+*{
+    margin: 0;
+    padding: 0;
+}
+```
+
+Bu kod sayfadaki bütün etiketlerin iç ve dış boşluklarını sıfırlar. Genellikle yeni bir projeye başlarken kullanılır.
+
+## Grup Seçici
+
+Grup seçici birden fazla etikete aynı CSS kodunu vermek için kullanılır. Etiketlerin arasına `,` (virgül) koyarız.
+
+```css
+h1, h2, p{
+    color: purple;
+}
+```
+
+Bu kod `h1`, `h2` ve `p` etiketlerinin yazı rengini mor yapar.

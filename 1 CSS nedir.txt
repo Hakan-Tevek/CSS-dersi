@@ -1,0 +1,5 @@
+CSS (**Cascading Style Sheets**) yani **CSS**, web sayfalarının görünümünü düzenlemek için kullanılan bir **stil (style) dilidir**.
+
+Yazı tipi (**font**), yazı boyutu, renkler, arka plan, kenarlıklar, animasyonlar, geçiş efektleri (**transition**) ve sayfadaki öğelerin düzeni gibi birçok görsel özelliği CSS ile ayarlayabiliriz.
+
+Günümüzde neredeyse tüm web sitelerinde CSS kullanılır. Hatta CSS kullanılmayan bir web sitesi görmek oldukça zordur. Çünkü HTML sayfanın iskeletini oluştururken, CSS o sayfanın güzel, düzenli ve kullanıcı dostu görünmesini sağlar.
